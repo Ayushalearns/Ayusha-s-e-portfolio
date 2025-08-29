@@ -1,0 +1,126 @@
+body {
+  font-family:'Times New Roman', Times, serif;
+  scroll-behavior:smooth;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #007f91, #00c7a7);
+  color: white;
+  padding-top: 80px; /* avoid navbar overlap */
+}
+.hero-img {
+  max-width: 350px;
+  border: 5px solid white;
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+}
+
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 4px;
+  background-color: #44c5ad;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  margin-left: -2px;
+}
+
+.timeline-item {
+  padding: 20px;
+  position: relative;
+  width: 50%;
+}
+
+.timeline-item.left { left: 0; }
+.timeline-item.right { left: 50%; }
+
+.timeline-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #44c5ad;
+  position: relative;
+}
+
+.timeline-content img {
+  max-height: 80px;
+  margin-bottom: 10px;
+}
+
+.timeline-item.left::before {
+  content: " ";
+  position: absolute;
+  top: 20px;
+  right: -10px;
+  border-width: 10px;
+  border-style: solid;
+  border-color: transparent transparent transparent #44c5ad;
+}
+
+.timeline-item.right::before {
+  content: " ";
+  position: absolute;
+  top: 20px;
+  left: -10px;
+  border-width: 10px;
+  border-style: solid;
+  border-color: transparent #44c5ad transparent transparent;
+}
+
+
+/* Personal Skills Circles */
+.skill-circle {
+  border: 3px solid #00c7a7;
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+.skill-circle:hover {
+  background: #00c7a7;
+  color: white;
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Skill Cards */
+.card.skill-card {
+  border: 2px solid transparent;
+  border-image: linear-gradient(135deg, #51c0e9, #00c7a7) 1;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.card.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Expanded skill card */
+.card.skill-card.expanded .card-body {
+  max-height: 400px;
+  overflow: auto;
+}
+.card.skill-card pre {
+  background: #2d2d2d;
+  color: #f8f8f2;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 0.9rem;
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 250px;
+}

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <!-- Prism.js for code highlighting -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="70" tabindex="0">
+
+  <!-- Navbar -->
+  <nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Ayusha Rayamajhi</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#personal-skills">Personal Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Knowledge Overview</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Demos">Demos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Text stays on the left side -->
+        <div class="col-md-6 text-white">
+          <h1 class="mb-3">Hi, I'm Ayusha Rayamajhi</h1>
+          <p class="lead">A full stack developer, designing and building dynamic web applications with passion, precision and patience. A team player who loves learning new things and working responsibly.</p>
+          <a href="#contact" class="btn btn-light mt-3">View Projects</a>
+        </div>
+        <!-- Photo stays on the right side -->
+        <div class="col-md-6 text-center">
+          <img src="image.jpg" alt="My Photo" class="img-fluid rounded-circle shadow-lg hero-img">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="container py-5">
+    <div class="text-center mb-4">
+      <h2>About Me</h2>
+      <p class="text-muted text-center"> 
+        I am an aspiring full-stack web developer, soon to graduate, with the enthusiasm of creating dynamic and interactive <br>
+        web-based applications. From the planning to the deployment stage, I enjoy being a part of every development step to <br>
+        facilitate smooth user experience. I stay updated with the latest technologies, continuously learning and developing <br>
+        my skills,as a quick learner and a team player. I am excited to grow as a developer and contribute to innovative projects.
+
+      </p>
+    </div>
+  </section>
+
+ <!-- Education Timeline Section -->
+<section id="education" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Education & Qualifications</h2>
+    <div class="timeline">
+
+      <!-- Aroma -->
+      <div class="timeline-item left">
+        <div class="timeline-content">
+          <img src="aroma.jpg" alt="Aroma English Secondary School Logo">
+          <h5>Aroma English Secondary School</h5>
+          <p>Bharatpur, Nepal</p>
+          <p class="fw-bold">completed Secondary Education Examination(SEE)</p>
+        </div>
+      </div>
+
+      <!-- Little Flower -->
+      <div class="timeline-item right">
+        <div class="timeline-content">
+          <img src="little_flower.jpg" alt="Little Flower School Logo">
+          <h5>Little Flower School</h5>
+          <p>Narayanghat, Nepal</p>
+          <p class="fw-bold">got School Leaving Certificate(SLC) on Higher Secondary Education(+2) on bio-science</p>
+        </div>
+      </div>
+
+      <!-- ISMT -->
+      <div class="timeline-item left">
+        <div class="timeline-content">
+          <img src="ismt_college.jpg" alt="ISMT College Logo">
+          <h5>ISMT College, Chitwan</h5>
+          <p>Bharatpur-12, Chitwan</p>
+          <p class="fw-bold">BSc (Hons) Computer Systems Engineering (IT), Affiliated with University of Sunderland in the UK</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Personal Skills Section -->
+  <section id="personal-skills" class="container py-5 text-center">
+    <h2 class="mb-4">Personal Skills</h2>
+    <div id="circleSkills" class="row g-4 justify-content-center">
+      <!-- Circles inserted-->
+    </div>
+  </section>
+
+  <!-- My Skills Section -->
+  <section id="skills" class="container py-5">
+    <h2 class="text-center mb-4">Brief Overview of My Knowledge</h2>
+    <div id="skillCards" class="row g-4">
+      <!--skill cards -->
+    </div>
+  </section>
+
+ <!-- Demos Section -->
+<section id="Demos" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Small demo of HTML, CSS, JavaScript</h2>
+    
+  <!-- Example: HTML Skill -->
+<div class="card skill-card">
+  <div class="card-body">
+    <h5 class="card-title">HTML</h5>
+    <div class="skill-details">
+      <p>HTML structures web content. Example snippet:</p>
+      <pre><code class="language-html">&lt;h1&gt;Hello World&lt;/h1&gt;</code></pre>
+      
+      <!-- Demo Output -->
+      <div class="demo mt-3 p-3 border rounded">
+        <h1>Hello World</h1>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card skill-card">
+  <div class="card-body">
+    <h5 class="card-title">CSS</h5>
+    <div class="skill-details">
+      <p>CSS styles elements. Example:</p>
+      <pre><code class="language-css">h1 { color: red; }</code></pre>
+
+      <!-- Demo section-->
+      <div class="demo mt-3 p-3 border rounded">
+        <h1 style="color: rgb(100, 234, 218);">Styled with CSS</h1>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card skill-card">
+  <div class="card-body">
+    <h5 class="card-title">JavaScript</h5>
+    <div class="skill-details">
+      <p>JS adds interactivity. Try it:</p>
+      <pre><code class="language-js">document.querySelector('#jsDemo').onclick = () =&gt; {
+  alert('Button clicked!');
+};</code></pre>
+
+      
+      <div class="demo mt-3 p-3 border rounded">
+        <button id="jsDemo" class="btn btn-warning">Click Me</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+ <!-- Portfolio Section -->
+<section id="portfolio" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Portfolio</h2>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+
+      <!-- Calculator Project -->
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="business-person-using-calculator-free-photo.jpg" class="card-img-top img-fluid" alt="Calculator Project">
+          <div class="card-body text-center">
+            <h5 class="card-title">Calculator</h5>
+            <p class="card-text">A simple calculator built with HTML, CSS, and JavaScript.</p>
+            <a href="https://github.com/Ayushalearns/calculator" target="_blank" class="btn btn-outline-primary">
+              View Code on GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Car Rental Project -->
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="car-keys.jpg" class="card-img-top img-fluid" alt="Car Rental Project">
+          <div class="card-body text-center">
+            <h5 class="card-title">We Are Cars (Car Rental)</h5>
+            <p class="card-text">Car rental application with booking features.</p>
+            <a href="https://github.com/Ayushalearns/WE-ARE-CARS-" target="_blank" class="btn btn-outline-primary">
+              View Code on GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Number Card Game Project -->
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="person using computer.jpg" class="card-img-top img-fluid" alt="Card Game Project">
+          <div class="card-body text-center">
+            <h5 class="card-title">Number Card Game</h5>
+            <p class="card-text">A console-based card game built with JavaScript.</p>
+            <a href="https://github.com/Ayushalearns/console-based-card-game" target="_blank" class="btn btn-outline-primary">
+              View Code on GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="container py-5 text-center">
+    <h2>Contact Me</h2>
+    <p>Phone no: +977 9745282988</p>
+    <p>Email: <a href="mailto:ayusha.rayamajhi1@gmail.com"> ayusha.rayamajhi1@gmail.com</a></p>
+  </section>
+
+  <script src="script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+</body>
+</html>

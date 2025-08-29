@@ -1,0 +1,44 @@
+{
+  "technicalSkills": [
+    {
+      "name": "HTML",
+      "description": "HTML(Hyper Text Markup Language) is the foundation and the building block of every web page, that acts as a skeleton or a framework in creating a web page with special tags to lay out structure of different components on a web page. HTML consists of over 100 tags that work to inform the browser about the layout and placements. ",
+      "snippet": "&lt;!DOCTYPE html&gt;\n&lt;html lang='en'&gt;\n&lt;head&gt;\n  &lt;meta charset='UTF-8'&gt;\n  &lt;meta name='viewport' content='width=device-width, initial-scale=1.0'&gt;\n  &lt;title&gt;Portfolio Example&lt;/title&gt;\n&lt;/head&gt;\n&lt;body&gt;\n  &lt;header&gt;\n    &lt;h1&gt;Welcome to My Portfolio&lt;/h1&gt;\n    &lt;nav&gt;\n      &lt;a href='#skills'&gt;Skills&lt;/a&gt;\n      &lt;a href='#portfolio'&gt;Portfolio&lt;/a&gt;\n    &lt;/nav&gt;\n  &lt;/header&gt;\n  &lt;main&gt;\n    &lt;section id='intro'&gt;\n      &lt;p&gt;This is an example of semantic HTML structure.&lt;/p&gt;\n    &lt;/section&gt;\n  &lt;/main&gt;\n  &lt;footer&gt;\n    &lt;p&gt;© 2025 My Portfolio&lt;/p&gt;\n  &lt;/footer&gt;\n&lt;/body&gt;\n&lt;/html&gt;"
+    },
+    {
+      "name": "CSS",
+      "description": "CSS(Cascading Style Sheet) is a styling language used to change the appearance and the feel of the web application. It helps in changing the font, color, spacing, etc ultimately improving the looks of the web application making it more appealing. They are of 3 types: inline CSS that is applied to specific line of code, internal CSS which is applied in the file via. the head tag and external CSS which is applied out of that respective file making seperate .CSS file.",
+      "snippet": "body {\n  margin: 0;\n  font-family: Arial, sans-serif;\n  background: linear-gradient(135deg, #007f91, #00c7a7);\n  color: #333;\n}\n\nheader {\n  background: #007f91;\n  color: white;\n  padding: 20px;\n  text-align: center;\n}\n\nnav a {\n  color: white;\n  margin: 0 10px;\n  text-decoration: none;\n}\n\nnav a:hover {\n  text-decoration: underline;\n}\n\n.card {\n  border: 2px solid #00c7a7;\n  border-radius: 12px;\n  padding: 20px;\n  transition: transform 0.3s ease;\n}\n\n.card:hover {\n  transform: scale(1.05);\n}"
+    },
+    {
+      "name": "JavaScript",
+      "description": "JavaScript is a programming language that adds functionality to a website. JavaScript is a universal web language with huge libraries that enhances user experience making the website smoother and more interactive. JavaScript is event driven i.e. it needs a certain event maybe a click, a scroll, etc to execute its code. ",
+      "snippet": "document.addEventListener('DOMContentLoaded', () =&gt; {\n  const button = document.querySelector('#clickMe');\n  button.addEventListener('click', () =&gt; {\n    const message = document.createElement('p');\n    message.textContent = 'Hello, you clicked the button!';\n    document.body.appendChild(message);\n  });\n\n  // Simple Todo List\n  const todos = [];\n  function addTodo(task) {\n    todos.push(task);\n    console.log(`Task added: ${task}`);\n  }\n  addTodo('Finish Portfolio Website');\n});"
+    },
+    {
+      "name": "Bootstrap",
+      "description": "Bootstrap is the most popular front-end framework that builds responsive, mobile first websites and web applications. Bootstrap is very efficient due to its large set of pre-made classes which instead of customizing CSS every single time, can directly be applied to the html code. ",
+      "snippet": "&lt;div class='container'&gt;\n  &lt;div class='row'&gt;\n    &lt;div class='col-md-4'&gt;\n      &lt;div class='card shadow-sm'&gt;\n        &lt;div class='card-body'&gt;\n          &lt;h5 class='card-title'&gt;Project Title&lt;/h5&gt;\n          &lt;p class='card-text'&gt;This is a project example styled with Bootstrap.&lt;/p&gt;\n          &lt;a href='#' class='btn btn-primary'&gt;View Project&lt;/a&gt;\n        &lt;/div&gt;\n      &lt;/div&gt;\n    &lt;/div&gt;\n  &lt;/div&gt;\n&lt;/div&gt;"
+    },
+    {
+        "name": "Node.js",
+      "description": "Node.js is a cross-platform, open-source JavaScript runtime environment that can run on Windows, Linux, Unix, macOS, and more. Node.js runs on the V8 JavaScript engine, and executes JavaScript code outside a web browser. Node.js lets developers use JavaScript to write command line tools and server-side scripting",
+      "snippet": "const express = require('express');\nconst app = express();\nconst PORT = 3000;\n\n// Middleware\napp.use(express.json());\n\n// Routes\napp.get('/', (req, res) =&gt; {\n  res.send('Welcome to my Node.js server!');\n});\n\napp.post('/api/todo', (req, res) =&gt; {\n  const task = req.body.task;\n  res.json({ message: `Task added: ${task}` });\n});\n\napp.listen(PORT, () =&gt; {\n  console.log(`Server running at http://localhost:${PORT}`);\n});"
+    }
+  ],
+  "personalSkills": [
+    "Teamwork",
+    "Leadership",
+    "Patience",
+    "Communication", 
+    "Creativity",
+    "Adaptability",
+    "Problem-Solving",
+    "Time Management",
+    "Listening",
+    "Positivity",
+    "Accountability",
+    "Honesty"
+
+  ]
+}
